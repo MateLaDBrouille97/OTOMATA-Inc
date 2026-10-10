@@ -12,8 +12,9 @@ export default function Home() {
     document.head.appendChild(link);
   }, []);
 
-  const links = [
+  const links = [ 
     { title: 'ÖTOMATA AGENCY', url: 'https://xn--tomataagency-3ib.com/', bgImage: '/OtomataA.png' },
+    { title: 'ÖTOMATA MAPS', url: 'https://www.otomatamaps.com', bgImage: '/Martinique3D.png' },
     { title: 'Budget IA', url: 'https://budget-indiv2.vercel.app/', bgImage: '/Budget.png' },
     { title: 'LLOYD', url: '#', bgImage: '/LLOYD21.png' },
     { title: 'AtriUM', url: 'https://atrihome2024.vercel.app/', bgImage: '/AtriHOME2.png' },
@@ -93,7 +94,7 @@ export default function Home() {
                   transform: 'rotate(-1.5deg)',
                 }}
               >
-                Biologist, Data Analyst &amp; Web developper
+                 Data Analyst, Web developper &amp; Biologist
               </p>
             </div>
           </div>
