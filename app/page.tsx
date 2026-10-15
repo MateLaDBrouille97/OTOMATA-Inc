@@ -14,6 +14,7 @@ export default function Home() {
 
   const links = [ 
     { title: 'ÖTOMATA AGENCY', url: 'https://xn--tomataagency-3ib.com/', bgImage: '/OtomataA.png' },
+     { title: 'ÖTOMATA BIOSCOPE', url: 'https://www.otomatabioscope.com/', bgImage: '/Bioscope1.png' },
     { title: 'ÖTOMATA MAPS', url: 'https://www.otomatamaps.com', bgImage: '/Martinique3D.png' },
     { title: 'Budget IA', url: 'https://budget-indiv2.vercel.app/', bgImage: '/Budget.png' },
     { title: 'LLOYD', url: '#', bgImage: '/LLOYD21.png' },
@@ -71,15 +72,7 @@ export default function Home() {
             >
               Manuel LABRIDY
             </h1>
-            <svg width="190" height="14" viewBox="0 0 190 14" aria-hidden="true">
-              <path
-                d="M3 8 C 40 2, 75 12, 110 6 S 165 2, 187 9"
-                fill="none"
-                stroke="#4527A0"
-                strokeWidth="2.5"
-                strokeLinecap="round"
-              />
-            </svg>
+           
 
             <div className="relative inline-block mt-1">
               <p
