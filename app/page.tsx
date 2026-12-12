@@ -14,6 +14,7 @@ export default function Home() {
 
   const links = [ 
     { title: 'ÖTOMATA AGENCY', url: 'https://xn--tomataagency-3ib.com/', bgImage: '/OtomataA.png' },
+    { title: 'ÖTOMATA CELLKIT', url: 'https://cellkit-three.vercel.app/', bgImage: '/CellKit.png' },
      { title: 'ÖTOMATA BIOSCOPE', url: 'https://www.otomatabioscope.com/', bgImage: '/Bioscope1.png' },
     { title: 'ÖTOMATA MAPS', url: 'https://www.otomatamaps.com', bgImage: '/Martinique3D.png' },
     { title: 'Budget IA', url: 'https://budget-indiv2.vercel.app/', bgImage: '/Budget.png' },
